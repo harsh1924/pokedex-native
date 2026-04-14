@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { useEffect, useMemo, useState } from 'react';
-import { FlatList, SafeAreaView, StyleSheet, Text, View } from 'react-native';
-
+import { FlatList, StyleSheet, Text, View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import { PokemonCard } from '@/components/pokemon/pokemon-card';
 import { usePokemonStore } from '@/state/pokemon-store';
 import type { PokemonListItem } from '@/types/pokemon';

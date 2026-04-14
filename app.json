@@ -36,7 +36,11 @@
       "reactCompiler": true
     },
     "extra": {
-      "apiBaseUrl": "https://pokeapi.co/api/v2"
+      "apiBaseUrl": "https://pokeapi.co/api/v2",
+      "router": {},
+      "eas": {
+        "projectId": "d4fb0756-0fc2-4b61-b217-e737b864950d"
+      }
     }
   }
 }
